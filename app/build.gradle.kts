@@ -59,7 +59,7 @@ dependencies {
 
     // AndroidX bàsic
     implementation("androidx.appcompat:appcompat:1.7.0")
-    implementation("androidx.constraintlayout:constraintlayout:2.2.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.2.2")
 
     // dependencia per a tests
     androidTestImplementation("androidx.test.ext:junit:1.1.5")
