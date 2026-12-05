@@ -48,8 +48,8 @@ android {
 dependencies {
 
     // Navigation Component modern
-    implementation("androidx.navigation:navigation-fragment-ktx:2.7.5")
-    implementation("androidx.navigation:navigation-ui-ktx:2.7.5")
+    implementation("androidx.navigation:navigation-fragment-ktx:2.10.2")
+    implementation("androidx.navigation:navigation-ui-ktx:2.10.2")
 
     // ViewPager2
     implementation("androidx.viewpager2:viewpager2:1.1.0")
