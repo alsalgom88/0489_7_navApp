@@ -1,3 +1,20 @@
 # Project exclude paths
 /.gradle/
 /build/
+
+# Fitxers locals i temporals
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.env
+.env.local
+.gradle/
+**/build/
+local.properties
+.kotlin/
+*.jks
+*.keystore
+.idea/workspace.xml
+.idea/caches/
