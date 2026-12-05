@@ -55,7 +55,7 @@ dependencies {
     implementation("androidx.viewpager2:viewpager2:1.1.0")
 
     // Material Design
-    implementation("com.google.android.material:material:1.12.0")
+    implementation("com.google.android.material:material:1.14.0")
 
     // AndroidX bàsic
     implementation("androidx.appcompat:appcompat:1.7.0")
